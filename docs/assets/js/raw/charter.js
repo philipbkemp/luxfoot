@@ -230,6 +230,14 @@ function loadSeason(season,level1=[],level2=[],level3=[],level4=[],level5=[],lev
     });
 }
 
+function addLegendComplex(clubs) {
+	let newClubs = [];
+	Object.keys(clubs).forEach(c=>{
+		newClubs.push(`${c}:${clubs[c]}`);
+	});
+	addLegend(newClubs);
+}
+
 function addLegend(clubs) {
 
     const SVG_NS = "http://www.w3.org/2000/svg";

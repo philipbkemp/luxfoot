@@ -1,11 +1,11 @@
 {
     "AAHE": {
-        "name": "Alliance Aischdall Hobscheid/Eischen",
-        "level": 4
+        "name": "Alliance Aischdall Hobscheid/Eischen"
     },
     "ADUD": {
         "name": "Alliance Dudelange",
-        "level": -1
+        "level": -1,
+        "club": "F91D"
     },
     "AFLX": {
         "name": "Avenir Flaxweiler"
@@ -17,8 +17,7 @@
         "name": "Alzetta Cruchten"
     },
     "ALLX": {
-        "name": "Alliance 01 Luxemburg",
-        "level": -1
+        "name": "Alliance 01 Luxemburg"
     },
     "AMRS": {
         "name": "Amis de la Moselle Remerschen"
@@ -30,8 +29,7 @@
         "name": "AS Remich"
     },
     "ARIS": {
-        "name": "Aris Bonnevoie",
-        "level": -1
+        "name": "Aris Bonnevoie"
     },
     "ASCB": {
         "name": "AS Colmar-Berg"
@@ -40,8 +38,7 @@
         "name": "AS Schifflange"
     },
     "ASDF": {
-        "name": "AS Differdange",
-        "level": -1
+        "name": "AS Differdange"
     },
     "ASLX": {
         "name": "AS Luxembourg"
@@ -50,16 +47,13 @@
         "name": "AS Red Black Luxembourg"
     },
     "ASTN": {
-        "name": "Alisontia Steinsel",
-        "level": 3
+        "name": "Alisontia Steinsel"
     },
     "ATBS": {
-        "name": "Atert Bissen",
-        "level": 1
+        "name": "Atert Bissen"
     },
     "AVBG": {
-        "name": "Avenir Beggen",
-        "level": 2
+        "name": "Avenir Beggen"
     },
     "AWDG": {
         "name": "Arminia Weidingen"
@@ -80,8 +74,7 @@
         "name": "Black Boys Bascharage"
     },
     "BDBB": {
-        "name": "Berdenia Berbourg",
-        "level": 2
+        "name": "Berdenia Berbourg"
     },
     "BECH": {
         "name": "Red Rovers Bech"
@@ -99,8 +92,7 @@
         "name": "FC Bigonville"
     },
     "BLVL": {
-        "name": "The Belval Belvaux",
-        "level": 2
+        "name": "The Belval Belvaux"
     },
     "BOUS": {
         "name": "US Bous"
@@ -151,15 +143,13 @@
         "name": "CS Mondorf-les-Bains"
     },
     "CSHL": {
-        "name": "CS Hollerich",
-        "level": -1
+        "name": "CS Hollerich"
     },
     "CPET": {
         "name": "CS Petange"
     },
     "CROD": {
-        "name": "Chiers Rodange",
-        "level": -1
+        "name": "Chiers Rodange"
     },
     "CSOB": {
         "name": "CS Oberkorn"
@@ -174,8 +164,7 @@
         "name": "Daring Club Eich"
     },
     "DIFF": {
-        "name": "Differdange 03",
-        "level": 1
+        "name": "Differdange 03"
     },
     "DONC": {
         "name": "FC Doncols"
@@ -188,7 +177,8 @@
     },
     "EBDU": {
         "name": "Etoile Bleu Dudelange",
-        "level": 0
+        "level": -1,
+        "club": "F91D"
     },
     "EGWM": {
         "name": "Egalité Weimerskirch"
@@ -204,7 +194,8 @@
     },
     "ERDU": {
         "name": "Etoile Rouge 1908 Dudelange",
-        "level": -1
+        "level": -1,
+        "club": "F91D"
     },
     "ERPL": {
         "name": "FC Erpeldange 72"
@@ -216,8 +207,7 @@
         "name": "Etoile Sportive Luxembourg"
     },
     "ETZE": {
-        "name": "Etzella Ettelbréck",
-        "level": 1
+        "name": "Etzella Ettelbréck"
     },
     "EVER": {
         "name": "FC Everlange"
@@ -239,8 +229,7 @@
         "name": "FC Bauschleiden/Baschleiden"
     },
     "FCNC": {
-        "name": "Fortuna Canach",
-        "level": -1
+        "name": "Fortuna Canach"
     },
     "FCOB": {
         "name": "FC Oberkorn"
@@ -252,8 +241,7 @@
         "name": "FC Ell"
     },
     "FOLA": {
-        "name": "Fola Esch",
-        "level": 2
+        "name": "Fola Esch"
     },
     "FOLS": {
         "name": "US Folschette"
@@ -269,11 +257,11 @@
     },
     "GDUD": {
         "name": "Gallia Dudelange",
-        "level": -1
+        "level": -1,
+        "club": "F91D"
     },
     "GOLD": {
-        "name": "Gold a Ro't Wiltz",
-        "level": -1
+        "name": "Gold a Ro't Wiltz"
     },
     "GRAU": {
         "name": "US Graulinster"
@@ -300,8 +288,7 @@
         "name": "US Hollerich/Bonnevoie"
     },
     "HOBS": {
-        "name": "CS Hobscheid",
-        "level": -1
+        "name": "CS Hobscheid"
     },
     "HOPB": {
         "name": "Hoping Burange"
@@ -310,8 +297,7 @@
         "name": "FC Hoscheid"
     },
     "HOST": {
-        "name": "US Hostert",
-        "level": 1
+        "name": "US Hostert"
     },
     "HRTB": {
         "name": "Hertha Beckerich"
@@ -332,15 +318,13 @@
         "name": "Jeunesse Biwer"
     },
     "JCNC": {
-        "name": "Jeunesse Canach",
-        "level": 2
+        "name": "Jeunesse Canach"
     },
     "JECT": {
         "name": "Jeunesse Echternach"
     },
     "JESH": {
-        "name": "Jeunesse Esch",
-        "level": 1
+        "name": "Jeunesse Esch"
     },
     "JFLX": {
         "name": "Jeunesse Flaxweiler"
@@ -361,8 +345,7 @@
         "name": "Jeunesse Heisdorf"
     },
     "JHTC": {
-        "name": "Jeunesse Hautcharage",
-        "level": -1
+        "name": "Jeunesse Hautcharage"
     },
     "JKGB": {
         "name": "Jeunesse Koerich/Goeblange"
@@ -371,8 +354,7 @@
         "name": "Jeunesse 07 Kayl"
     },
     "JMAM": {
-        "name": "Jeunesse Mamer",
-        "level": -1
+        "name": "Jeunesse Mamer"
     },
     "JMON": {
         "name": "Jeunesse Mondercange"
@@ -402,8 +384,7 @@
         "name": "Jeunesse Useldange"
     },
     "JVRL": {
-        "name": "Jeunesse Verlorenkost",
-        "level": -1
+        "name": "Jeunesse Verlorenkost"
     },
     "JWAS": {
         "name": "Jeunesse Wasserbillig"
@@ -415,8 +396,7 @@
         "name": "Jeunesse Wilwerdingen"
     },
     "KAER": {
-        "name": "UN Käerjéng 97",
-        "level": 1
+        "name": "UN Käerjéng 97"
     },
     "KHLN": {
         "name": "FC Kehlen"
@@ -443,22 +423,19 @@
         "name": "Koeppchen Wormeldange"
     },
     "LADH": {
-        "name": "Les Aiglons Dalheim",
-        "level": 4
+        "name": "Les Aiglons Dalheim"
     },
     "LAHD": {
         "name": "Les Ardennais Huldange"
     },
     "LARD": {
-        "name": "Les Ardoisiers Perlé",
-        "level": 5
+        "name": "Les Ardoisiers Perlé"
     },
     "LLMP": {
         "name": "FC Luxembourg Limpertsberg"
     },
     "LRNZ": {
-        "name": "FC Lorentzweiler",
-        "level": 2
+        "name": "FC Lorentzweiler"
     },
     "LUNA": {
         "name": "Luna Oberkorn"
@@ -467,8 +444,7 @@
         "name": "FC Luxembourg City"
     },
     "MAMR": {
-        "name": "Mamer 32",
-        "level": 2
+        "name": "Mamer 32"
     },
     "MANC": {
         "name": "Mansfeldia Clausen"
@@ -477,8 +453,7 @@
         "name": "Marisca Mersch"
     },
     "MDLB": {
-        "name": "US Mondorf-les-Bains",
-        "level": 1
+        "name": "US Mondorf-les-Bains"
     },
     "MERL": {
         "name": "US Merl"
@@ -526,8 +501,7 @@
         "name": "Olympia Christnach/Waldbillig"
     },
     "OYMP": {
-        "name": "Olympique Äischen",
-        "level": -1
+        "name": "Olympique Äischen"
     },
     "PHLK": {
         "name": "Phalanx Kleinbettingen"
@@ -542,16 +516,13 @@
         "name": "Progrès Grund"
     },
     "PRON": {
-        "name": "Progrès Niederkorn",
-        "level": 1
+        "name": "Progrès Niederkorn"
     },
     "RACE": {
-        "name": "Racing Union",
-        "level": 1
+        "name": "Racing Union"
     },
     "RACL": {
-        "name": "Racing Club Luxembourg",
-        "level": -1
+        "name": "Racing Club Luxembourg"
     },
     "RAMB": {
         "name": "US Rambrouch"
@@ -560,8 +531,7 @@
         "name": "Red Boys Aspelt"
     },
     "RBDF": {
-        "name": "Red Boys Differdange",
-        "level": -1
+        "name": "Red Boys Differdange"
     },
     "RBE7": {
         "name": "Red Black-Egalité 07"
@@ -594,8 +564,7 @@
         "name": "RM 86 Luxembourg"
     },
     "RODG": {
-        "name": "FC Rodange 91",
-        "level": 2
+        "name": "FC Rodange 91"
     },
     "ROLG": {
         "name": "CS Rollingergrund"
@@ -607,8 +576,7 @@
         "name": "Rupensia Lusitanos Larochette"
     },
     "RROD": {
-        "name": "Racing Rodange",
-        "level": -1
+        "name": "Racing Rodange"
     },
     "RSMB": {
         "name": "Red Star Merl/Belair"
@@ -644,16 +612,15 @@
         "name": "FC Schieren"
     },
     "SCLX": {
-        "name": "SC Luxembourg",
-        "level": -1
+        "name": "SC Luxembourg"
     },
     "SDIF": {
-        "name": "SC Differdange",
-        "level": -1
+        "name": "SC Differdange"
     },
     "SDUD": {
         "name": "Stade Dudelange",
-        "level": -1
+        "level": -1,
+        "club": "F91D"
     },
     "SELL": {
         "name": "SC Ell"
@@ -671,8 +638,7 @@
         "name": "CS Sanem"
     },
     "SPOR": {
-        "name": "Spora Luxembourg",
-        "level": -1
+        "name": "Spora Luxembourg"
     },
     "SPST": {
         "name": "Sporting Steinfort"
@@ -693,8 +659,7 @@
         "name": "Sura Michelau"
     },
     "SWFT": {
-        "name": "Swift Hesperange",
-        "level": 1
+        "name": "Swift Hesperange"
     },
     "SYRA": {
         "name": "Syra Mensdorf"
@@ -721,8 +686,7 @@
         "name": "Union Beckerich"
     },
     "UBSH": {
-        "name": "US Bascharage",
-        "level": -1
+        "name": "US Bascharage"
     },
     "UEDF": {
         "name": "US Eschdorf"
@@ -731,19 +695,16 @@
         "name": "US Esch"
     },
     "UFLN": {
-        "name": "US Feulen",
-        "level": 2
+        "name": "US Feulen"
     },
     "ULUX": {
-        "name": "Union Luxembourg",
-        "level": -1
+        "name": "Union Luxembourg"
     },
     "UMRT": {
         "name": "US Mertert"
     },
     "UNAS": {
-        "name": "UNA Strassen",
-        "level": 1
+        "name": "UNA Strassen"
     },
     "UNMW": {
         "name": "Union Mertert/Wasserbillig"
@@ -755,36 +716,33 @@
         "name": "Union Titus Petange"
     },
     "URUM": {
-        "name": "US Rumelange",
-        "level": 1
+        "name": "US Rumelange"
     },
     "USBC": {
         "name": "US Berdorf/Consdorf"
     },
     "USDD": {
         "name": "US Dudelange",
-        "level": -1
+        "level": -1,
+        "club": "F91D"
     },
     "USMM": {
         "name": "US Moutfort/Medingen"
     },
     "USND": {
-        "name": "US Niederwiltz",
-        "level": -1
+        "name": "US Niederwiltz"
     },
     "UWLD": {
         "name": "US Waldbillig"
     },
     "VICR": {
-        "name": "Victoria Rosport",
-        "level": 1
+        "name": "Victoria Rosport"
     },
     "VINE": {
         "name": "Vinesca Ehnen"
     },
     "WALF": {
-        "name": "Résidence Walferdange",
-        "level": 1
+        "name": "Résidence Walferdange"
     },
     "WGLW": {
         "name": "White-Green Lorentzweiler"
@@ -793,8 +751,7 @@
         "name": "AS Wincrange"
     },
     "WLTZ": {
-        "name": "FC Wiltz 71",
-        "level": 1
+        "name": "FC Wiltz 71"
     },
     "WRMC": {
         "name": "Weiss a Ro't Michelau"

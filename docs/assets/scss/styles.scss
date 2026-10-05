@@ -437,3 +437,26 @@ table.paginate {
 .align-left {
     text-align: left !important;
 }
+
+.family-history {
+    border-collapse: collapse;
+    th {
+        background: black;
+        color: white;
+        padding: 5px 30px;
+        &:not(:last-child) {
+            border-right: 1px solid white;
+        }
+    }
+    td {
+        border: 1px solid #000;
+        padding: 5px 10px;
+        &.empty {
+            border: none;
+        }
+        &.focus {
+            background: #eeeeee;
+            font-weight: bold;
+        }
+    }
+}

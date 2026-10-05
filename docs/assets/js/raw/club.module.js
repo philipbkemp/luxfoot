@@ -8,6 +8,10 @@ const showSection = params.show ?? "history";
 window.allTeams = [];
 window.dataKeySet = [];
 
+if ( ! params.focus ) {
+    params.focus = params.club;
+}
+
 try {
     const [rTeams,rClub] = await Promise.all([
         fetch("data/teams.json"),
@@ -29,19 +33,26 @@ try {
 function doneFetch(data) {
     window.dataKeySet = [...window.dataKeySet,...Object.keys(data)];
 
-    document.getElementsByTagName("H1")[0].innerHTML += data.name;
+    document.getElementsByTagName("H1")[0].innerHTML += window.allTeams[params.focus].name;
     document.title += " | " + data.name;
     window.dataKeySet = window.dataKeySet.filter(key => key !== 'name');
 
     if ( data.history ) {
         let thisSectionNavHistory = document.createElement("A");
         thisSectionNavHistory.href = "club.html?club="+club+"&show=history";
+        if ( params.focus !== params.club ) {
+            thisSectionNavHistory.href += `&focus=${params.focus}`;
+        }
         thisSectionNavHistory.innerHTML = "History";
         let thisSectionNavLiHistory = document.createElement("LI");
         thisSectionNavLiHistory.append(thisSectionNavHistory);
         if ( showSection === "history" ) {
             thisSectionNavHistory.classList.add("active");
-            drawHistory(data.history,data.founded,data.refounded,data.rerefounded);
+            if ( data.family ) {
+                drawFamilyTree(data.family);
+            } else {
+                drawHistory(data.history,data.founded,data.refounded,data.rerefounded);
+            }
         }
         sectionNav.append(thisSectionNavLiHistory);
 
@@ -49,11 +60,15 @@ function doneFetch(data) {
         window.dataKeySet = window.dataKeySet.filter(key => key !== 'founded');
         window.dataKeySet = window.dataKeySet.filter(key => key !== 'refounded');
         window.dataKeySet = window.dataKeySet.filter(key => key !== 'rerefounded');
+        window.dataKeySet = window.dataKeySet.filter(key => key !== 'family');
     }
 
     if ( data.league ) {
         let thisSectionNavLeague = document.createElement("A");
         thisSectionNavLeague.href = "club.html?club="+club+"&show=league";
+        if ( params.focus !== params.club ) {
+            thisSectionNavLeague.href += `&focus=${params.focus}`;
+        }
         thisSectionNavLeague.innerHTML = "League Record";
         let thisSectionNavLiLeague = document.createElement("LI");
         thisSectionNavLiLeague.append(thisSectionNavLeague);
@@ -68,19 +83,34 @@ function doneFetch(data) {
 
     let thisSectionNavPosition = document.createElement("A");
     thisSectionNavPosition.href = "club.html?club="+club+"&show=chart";
+    if ( params.focus !== params.club ) {
+        thisSectionNavPosition.href += `&focus=${params.focus}`;
+    }
     thisSectionNavPosition.innerHTML = "Position History";
     let thisSectionNavLiPosition = document.createElement("LI");
     thisSectionNavLiPosition.append(thisSectionNavPosition);
     window.dataKeySet = window.dataKeySet.filter(key => key !== 'colour');
     window.dataKeySet = window.dataKeySet.filter(key => key !== 'historical_clubs');
+    window.dataKeySet = window.dataKeySet.filter(key => key !== 'colours');
     if ( showSection === "chart" ) {
         thisSectionNavPosition.classList.add("active");
-        drawChart(club,(data.colour));
-        if ( data.historical_clubs ) {
-            data.historical_clubs.forEach(hs=>{
-               drawFocus(hs.split(":")[0],hs.split(":")[1]);
+        if ( ! data.colours ) {
+            drawChart(params.focus,(data.colour));
+            if ( data.historical_clubs ) {
+                data.historical_clubs.forEach(hs=>{
+                    drawFocus(hs.split(":")[0],hs.split(":")[1]);
+                });
+                addLegend([`${club}:${data.colour}`,...data.historical_clubs]);
+            }
+        }
+        if ( data.colours ) {
+            drawChart(params.focus,data.colours[params.focus]);
+            Object.keys(data.colours).forEach(colour=>{
+                if ( colour !== params.focus ) {
+                    drawFocus(colour,data.colours[colour]);
+                }
+                addLegendComplex(data.colours);
             });
-            addLegend([`${club}:${data.colour}`,...data.historical_clubs]);
         }
     }
     sectionNav.append(thisSectionNavLiPosition);
@@ -104,6 +134,85 @@ function doneFetch(data) {
         console.error(window.dataKeySet.join(", "));
         console.log(data);
     }
+}
+
+function drawFamilyTree(family) {
+    let familyTable = document.createElement("TABLE");
+    familyTable.classList.add("family-history");
+
+    let familyTableHead = document.createElement("THEAD");
+    let familyTableHeadRow = document.createElement("TR");
+
+    let familyTableBody = document.createElement("TBODY");
+    let familyTableRows = [];
+    let rows = [];
+
+    for ( let i=0 ; i<family.length ; i++ ) {
+        let season = document.createElement("TH");
+        season.textContent = family[i].season;
+        familyTableHeadRow.append(season);
+
+        for ( let j=0 ; j<family[i].clubs.length ; j++ ) {
+            if ( typeof rows[j] === "undefined" ) {
+                rows[j] = [];
+            }
+
+            rows[j].push({rows:1,cols:1,club:family[i].clubs[j]});
+        }
+    }
+
+    for ( let a=0 ; a<rows.length ; a++ ) {
+        for ( let b=0 ; b<rows[a].length ; b++ ) {
+            if ( rows[a][b].club ) {
+
+               for ( let c=(b+1) ; c<rows[a].length ; c++ ) {
+                    if ( rows[a][b].club === rows[a][c].club ) {
+                        rows[a][b].cols++;
+                        rows[a][c].club = null;
+                    }
+                }
+
+                for ( let d=(a+1) ; d<rows.length ; d++ ) {
+                    if ( rows[a][b].club === rows[d][b].club && rows[a][b].cols === 1 ) {
+                        rows[a][b].rows++;
+                        rows[d][b].club = null;
+                    }
+                }
+
+            }
+        }
+    }
+
+    rows.forEach(tr=>{
+        let thisRow = document.createElement("TR");
+        tr.forEach(td=>{
+            if ( td.club ) {
+                let thisCell = document.createElement("TD");
+                thisCell.textContent = window.allTeams[td.club]?.name ?? td.club;
+
+                if ( td.club === params.focus ) {
+                    thisCell.classList.add("focus");
+                }
+                thisCell.setAttribute("colspan",td.cols);
+                thisCell.setAttribute("rowspan",td.rows);
+
+                if ( td.club.trim() === "" ) {
+                    thisCell.classList.add("empty");
+                }
+
+                thisRow.append(thisCell);
+            }
+        });
+        familyTableBody.append(thisRow);
+    });
+
+    familyTableHead.append(familyTableHeadRow);
+
+    familyTable.append(familyTableHead);
+    familyTable.append(familyTableBody);
+
+
+    dataContainer.append(familyTable);
 }
 
 function drawHistory(history,founded,refounded,rerefounded) {

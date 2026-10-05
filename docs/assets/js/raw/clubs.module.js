@@ -21,10 +21,10 @@ let divisions = [{
 const dataContainer = document.getElementById("dataContainer");
 
 window.dataKeySet = [];
-    
+
 try {
     const rTeams = await fetch("data/teams.json");
-    doneFetch(await rTeams.json())                
+    doneFetch(await rTeams.json())
 } catch (error) {
     handleError(error);
 }
@@ -39,7 +39,7 @@ function doneFetch(data) {
             }
         }
     });
-    
+
     divisions.forEach(div=>{
         let divHeader = document.createElement("H2");
         divHeader.innerHTML = div.name;
@@ -47,14 +47,14 @@ function doneFetch(data) {
         let divClubs = document.createElement("UL");
         divClubs.id = "seasonlist";
         divClubs.classList.add("no-margin");
-        
+
         Object.keys(div.clubs)
         .sort((a, b) => div.clubs[a].name.localeCompare(div.clubs[b].name))
         .forEach(cKey=>{
             let clubLi = document.createElement("LI");
             let clubLink = document.createElement("A");
             clubLink.innerHTML = div.clubs[cKey].name;
-            clubLink.setAttribute("href","club.html?club="+cKey);
+            clubLink.setAttribute("href",`club.html?club=${div.clubs[cKey].club}&focus=${cKey}`);
             clubLi.append(clubLink);
             divClubs.append(clubLi);
         });
