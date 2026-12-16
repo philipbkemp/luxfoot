@@ -8,7 +8,8 @@
 		<link rel="stylesheet" href="assets/css/styles.css" />
 		<link rel="icon" type="image/x-icon" href="favicon.png" />
 	</head>
-	<body>
+	<body class="loading">
+
 		<div class="container-fluid sticky-top">
 			<nav class="navbar navbar-expand-lg">
 				<div class="container">
@@ -34,13 +35,24 @@
 							</li>
 						</ul>
 						<span class="navbar-text">
-							Updated 2026-12-14
+							Updated <span id="updated_timestamp">XXXX-XX-XX</span>
 						</span>
 					</div>
 				</div>
 			</nav>
 		</div>
-        <div class="container mt-4 mb-5">
+
+		<div class="container mt-4 pb-5 mb-5">
+			<div class="row">
+				<div class="col-12 mt-5">
+					<div class="alert alert-info mt-5">
+						A reload is coming. Placeholders are holding place. Data is being loaded.
+					</div>
+				</div>
+			</div>
+		</div>
+
+        <div class="container mt-4 mb-5 d-none">
             <h2 id="men">Men's teams</h2>
             <h3>National Division</h3>
             <div class="row row-cols-5 g-3">
@@ -101,6 +113,9 @@
                 <div class="col"><a href="club.html?c=BLVL&" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
             </div>
         </div>
+
 		<script src="assets/js/min/bootstrap.bundle.min.js"></script>
+		<script src="assets/js/min/scripts.min.js"></script>
+		<script src="assets/js/min/clubs.min.js"></script>
 	</body>
 </html>

@@ -326,3 +326,34 @@ abbr[title] {
     text-decoration-style: dashed;
     text-underline-offset: 4px;
 }
+
+body.loading {
+    overflow: hidden;
+    &:before {
+        background-color: #ffffff;
+        bottom: 0;
+        content: "";
+        left: 0;
+        position: absolute;
+        right: 0;
+        top: 0;
+        z-index: 99999;
+    }
+    &:after {
+        animation: loadingSwipe 1.5s infinite;
+        bottom: 0;
+        content: "";
+        background: linear-gradient(90deg,transparent,#dddddd,transparent);
+        left: 0;
+        position: absolute;
+        right: 0;
+        top: 0;
+        transform: translateX(-100%);
+        z-index: 99999;
+    }
+}
+@keyframes loadingSwipe {
+    100% {
+        transform: translateX(100%);
+    }
+}
