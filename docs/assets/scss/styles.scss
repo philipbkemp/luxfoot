@@ -1,462 +1,328 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
-    font-family: monospace;
-}
-body {
-    margin-bottom: 150px;
-    padding: 0 20px;
-}
-p {
-    &.error {
-        color: red;
-    }
-}
-a {
-    color: #000000;
-    text-underline-offset: 3px;
-}
-abbr {
-    text-underline-offset: 3px;
-    text-decoration-color: #FFFFFF;
-    cursor: help;
-}
-table.winners abbr {
-    text-decoration-color: #000000;
+    font-family: "Roboto", sans-serif;
 }
 
-.nav > * {
-    border-bottom: 1px solid #CCCCCC;
-    margin: 0;
-    padding: 10px 0;
+h3 {
+    font-size: 1rem;
+    margin: 10px 0 0 0;
+    padding: 10px 0 0 0;
 }
 
-#dataContainer {
-    h2:not(:first-of-type) {
-        margin-top: 50px;
-    }
+[id] {
+    scroll-margin-top: 90px;
 }
 
-.data {
-    padding: 20px 0;
-}
-
-.stat-label {
-    width: 100px;
-    display: inline-block;
-}
-
-.no-margin {
-    margin: 0 !important;
-}
-
-#seasonlist {
-    margin: 30px 10px;
-    padding: 0;
-    &.even-spread {
-        display: grid;
-        grid-template-columns: repeat(10, auto);
-    }
-}
-#prev-next,
-#competitions {
-    padding: 20px 0;
-}
-#seasonlist,
-#prev-next,
-#competitions {
-    li {
-        list-style-type: none;
-        display: inline-block;
-        a {
-            border: 1px solid black;
-            display: block;
-            padding: 5px 10px;
-            margin-bottom: 5px;
-            margin-right: 10px;
-            min-width: 55px;
-            text-align: center;
-            text-decoration: none;
-            &.active {
-                background-color: #dddddd;
-            }
-            &:hover {
-                background-color: #eeeeee;
-            }
-        }
-        .spacer {
-            opacity: 0;
-            pointer-events: none;
+.navbar {
+    background: #ffffff;
+    border-bottom: 2px solid #2b5873;
+    &-brand {
+        img {
+            max-height: 50px;
         }
     }
-}
-
-table.standings {
-    border-collapse: collapse;
-    th,
-    td {
-        border: 1px solid #000000;
-        padding: 5px 10px;
-        min-width: 50px;
-        text-align: center;
-    }
-    th {
-        background-color: #000000;
-        color: #FFFFFF;
-    }
-    &:not(.standings-history) {
-        td:nth-child(2) {
-            text-align: left;
-            min-width: 250px;
-        }
-    }
-    &.notes__none {
-        th:last-child,
-        td:last-child {
-            display: none;
-        }
-    }
-    &.notes__some {
-        th:last-child,
-        td:last-child {
-            min-width: 300px;
-            text-align: left;
-        }
-    }
-
-    &.standings-history {
-        td:nth-child(1) {
-            text-align: left;
-            min-width: 70px;
-        }
-        td:nth-child(2),
-        td:nth-child(3),
-        td:nth-child(4),
-        td:nth-child(5),
-        td:nth-child(6),
-        td:nth-child(7) {
-            min-width: 20px;
-        }
-        td:nth-child(8) {
-            text-align: left;
-            min-width: 250px;
-        }
-        &.notes__some {
-            th:last-child,
-            td:last-child {
-                min-width: 150px;
-            }
-        }
-        .gap-year {
-            display: table-cell !important;
-            background: #ccc;
-        }
-    }
-}
-
-table.matches {
-    border-collapse: collapse;
-    abbr[title] {
-        text-decoration-color: black !important;
-    }
-    td {
-        border: 1px solid #000000;
-        padding: 5px 10px;
-        min-width: 50px;
-        text-align: center;
-    }
-    td:nth-child(1) {
-        width: 100px;
-    }
-    td:nth-child(2)[colspan] {
-        text-align: left !important;
-    }
-    &.notes__none {
-        td:last-child {
-            display: none;
-        }
-    }
-    &.dates__none td:first-child {
-        display: none;
-    }
-    .match-bye {
-        display: table-cell !important;
-        text-align: left;
-    }
-    .match-loser {
-        opacity: 0.5;
-    }
-    &.matches-withcomp {
-        td:nth-child(2),
-        td:nth-child(3) {
-            width: 100px;
-        }
-        td:nth-child(4) {
-            width: 250px;
-            text-align: right;
-        }
-        td:nth-child(5) {
-            width: 76px;
-        }
-        td:nth-child(6) {
-            width: 250px;
-            text-align: left;
-        }
-        td:nth-child(7) {
-            width: 450px;
-            text-align: left;
-        }
-    }
-    &:not(.matches-withcomp) {
-        td:nth-child(2):not(.replay-score) {
-            width: 250px;
-            text-align: right;
-        }
-        td:nth-child(3) {
-            width: 76px;
-        }
-        td:nth-child(4) {
-            width: 250px;
-            text-align: left;
-        }
-        td:nth-child(5) {
-            width: 450px;
-            text-align: left;
-        }
-    }
-    &.matches--extradata {
-        td {
-            vertical-align: top;
-        }
-        tr:nth-child(3n+1) td {
-            border-bottom: none;
-        }
-        tr:nth-child(3n+3) td {
-            border-top: none;
-        }
-        tr:nth-child(3n+2) td {
-            border-top: none;
-            border-bottom: none;
-        }
-        tr:is(:nth-child(3n+2), :nth-child(3n+3)) td:nth-child(2),
-        tr:is(:nth-child(3n+2), :nth-child(3n+3)) td:nth-child(3),
-        tr:is(:nth-child(3n+2), :nth-child(3n+3)) td:nth-child(4) {
-            border-top: 1px solid #ccc;
-        }
-    }
-}
-
-table.matchgrid {
-    border-collapse: collapse;
-    abbr[title] {
-        text-decoration-color: black !important;
-    }
-    th,
-    td {
-        border: 1px solid black;
-        padding: 5px 10px;
-        text-align: center;
-        min-width: 50px;
-    }
-    td:nth-child(1) {
-        text-align: left;
-        font-weight: bold;
-    }
-}
-
-table.club-history {
-    border-collapse: collapse;
-    td,
-    th {
-        padding: 5px 10px;
-        border: 1px solid black;
-    }
-    th {
-        background: black;
-        color: white;
-    }
-    th:nth-child(1),
-    td:nth-child(1){
-        width: 100px;
-        text-align: center;
-    }
-    th:nth-child(2),
-    td:nth-child(2){
-        width: 600px;
-        text-align: left;
-    }
-}
-
-table.opponents {
-    border-collapse: collapse;
-    th,
-    td {
-        border: 1px solid black;
-        padding: 5px 10px;
-        min-width: 30px;
-        text-align: center;
-    }
-    thead th {
-        background: black;
-        color: white;
-    }
-    tbody td:nth-of-type(1) {
-        min-width: 250px;
-        text-align: left;
-    }
-}
-
-table.int-caps {
-    border-collapse: collapse;
-    margin-top: 20px;
-    th,
-    td {
-        border: 1px solid black;
-        padding: 5px 10px;
-    }
-    th {
-        background: black;
-        color: white;
-    }
-    tr {
-        :nth-child(1),
-        :nth-child(2) {
-            width: 50px;
-            text-align: center;
-        }
-        > :nth-child(3) {
-            width: 250px;
-        }
-        :nth-child(3) {
-            padding: 0 !important;
-        }
-    }
-    a {
-        width: calc( 100% - 10px ) !important;
-        display: block;
-        text-align: left !important;
-        padding: 5px 5px;
+    .nav-link {
+        border: 2px solid transparent;
+        border-radius: 10px;
+        margin-right: 5px;
         &:hover {
             background-color: #eeeeee;
         }
-    }
-}
-
-tr.to-playoff--barrage_dh1 {
-    background: #ffe07b55;
-}
-tr.to-playoff--title,
-tr.to-playoff--title_playoff,
-td.match-isdraw {
-    background: #aad9f555;
-}
-tr.to-playoff--promotion_p,
-tr.to-playoff--promotion_1,
-tr.to-playoff--promotion_2,
-tr.to-playoff--promotion_3,
-tr.to-playoff--promotion_2_2 {
-    background: #bedf7c55;
-}
-tr.is-champion {
-    background: #aad9f5;
-}
-tr.is-promoted,
-td.match-iswin {
-    background: #bedf7c;
-}
-tr.to-playoff--relegation,
-tr.to-playoff--relegation_p_2,
-tr.to-playoff--relegation_1,
-tr.to-playoff--relegation_2,
-tr.to-playoff--relegation_2_1,
-tr.to-playoff--relegation_2_2,
-tr.to-playoff--relegation_2_3 {
-    background: #e1928455;
-}
-tr.is-relegated,
-td.match-isloss {
-    background: #e19284;
-}
-tr.is-removed {
-    background: #db0404;
-    color: #FFFFFF;
-}
-tr.is-relegated-twice {
-    background: #ff8a75;
-}
-
-table.winners {
-    border-collapse: collapse;:nth-child(4) {
-    width: calc( 100% - 50px - 50px - 250px );
-    text-align: left;
-}
-    margin-top: 20px;
-    width: 100%;
-    th,
-    td {
-        border: 1px solid black;
-        padding: 5px 10px;
-    }
-    th {
-        background: black;
-        color: white;
-    }
-    tr {
-        > :nth-child(1),
-        > :nth-child(3) {
-            width: 50px;
-            text-align: center;
-        }
-        > :nth-child(2) {
-            width: 250px;
-        }
-        > :nth-child(4) {
-            width: calc( 100% - 50px - 50px - 250px );
-            text-align: left;
-        }
-    }
-}
-
-
-table.paginate {
-    tbody tr:not(.page-active) {
-        display: none;
-    }
-    button.paginator {
-        background: white;
-        border: 1px solid black;
-        margin: 10px 5px;
-        cursor: pointer;
-        &:hover {
-            background-color: #eeeeee;
-        }
-        &.page-active {
-            background-color: #dddddd;
-        }
-    }
-}
-
-.align-left {
-    text-align: left !important;
-}
-
-.family-history {
-    border-collapse: collapse;
-    th {
-        background: black;
-        color: white;
-        padding: 5px 30px;
-        &:not(:last-child) {
-            border-right: 1px solid white;
-        }
-    }
-    td {
-        border: 1px solid #000;
-        padding: 5px 10px;
-        &.empty {
-            border: none;
-        }
-        &.focus {
-            background: #eeeeee;
+        &.active {
+            border: 2px solid #eeeeee;
             font-weight: bold;
         }
     }
+    &-text {
+        font-size: 0.8rem;
+    }
+}
+
+.btn {
+    &-outline-primary {
+        border-color: #2b5873;
+        color: black;
+        &:hover {
+            background: #2b5873;
+            border-color: #2b5873;
+            color: white;
+        }
+    }
+}
+
+.row-cols-10 > * {
+    flex: 0 0 auto;
+    width: 10%;
+}
+
+.border-wrapped {
+    max-width: max-content;
+}
+
+table {
+    tbody {
+        tr:last-child {
+            td, th {
+                border-bottom: 0;
+            }
+        }
+    }
+    tfoot {
+        &:not(.pager) {
+            font-size: 0.8rem;
+            font-style: italic;
+            td {
+                border-top: 1px solid #000000;
+            }
+        }
+        &.pager {
+            text-align: center;
+            button {
+                background-color: transparent;
+                border: 1px solid #666666;
+                border-radius: 7px;
+                margin-right: 5px;
+                padding: 5px 10px;
+                &:last-child {
+                    margin-right: 0;
+                }
+                &:hover {
+                    background-color: #eeeeee;
+                }
+            }
+        }
+    }
+    &.table-standings {
+        thead {
+            tr {
+                th {
+                    text-align: center;
+                    &:nth-of-type(2) {
+                        text-align: left;
+                    }
+                }
+            }
+        }
+        tbody {
+            tr {
+                td {
+                    text-align: center;
+                    width: 80px;
+                }
+                &.champion > * {
+                    background-color: #BBF3BB;
+                }
+                &.europe > * {
+                    background-color: #FFFFBB;
+                }
+                &.playoff-relegation > * {
+                    background-color: #FFCCCC;
+                }
+                &.playoff-promotion > * {
+                    background-color: #CCF3CC;
+                }
+                &.relegation > * {
+                    background-color: #FFBBBB;
+                }
+            }
+        }
+    }
+    &.table-results {
+        thead {
+            th {
+                text-align: center;
+            }
+        }
+        tbody {
+            td {
+                text-align: center;
+                &.home-win {
+                    background-color: #BBF3FF;
+                }
+                &.draw {
+                    background-color: #FFFFBB;
+                }
+                &.away-win {
+                    background-color: #FFBBBB;
+                }
+            }
+        }
+    }
+    &.table-matches {
+        table-layout: fixed;
+        width: 100%;
+        tr:nth-child(1) {
+            visibility: hidden;
+            td {
+                height: 0;
+                line-height: 0;
+                padding: 0;
+                border: 0;
+            }
+        }
+
+        td {
+            &:nth-of-type(1) { width: calc(50% - 50px); text-align: right; }
+            &:nth-of-type(2) { width: 100px;text-align: center; }
+            &:nth-of-type(3) { width: calc(50% - 50px);text-align: left; }
+        }
+
+        th {
+            text-align: center;
+        }
+
+        .club-qualifier {
+            color: #666666;
+            font-size: 0.8rem;
+        }
+    }
+    &.table-matches-dated {
+        table-layout: fixed;
+        width: 100%;
+        tr:nth-child(1) {
+            visibility: hidden;
+            td {
+                height: 0;
+                line-height: 0;
+                padding: 0;
+                border: 0;
+            }
+        }
+
+        td {
+            &:nth-of-type(1) { width: 150px; text-align: left; }
+            &:nth-of-type(2) { width: calc(50% - 125px); text-align: right; }
+            &:nth-of-type(3) { width: 100px;text-align: center; }
+            &:nth-of-type(4) { width: calc(50% - 125px);text-align: left; }
+        }
+
+        th {
+            text-align: center;
+        }
+
+        .club-qualifier {
+            color: #666666;
+            font-size: 0.8rem;
+        }
+    }
+    &.table-matches-detailed {
+        table-layout: fixed;
+        width: 100%;
+
+        td {
+            &:nth-of-type(1) {
+                width: 150px;
+                text-align: left;
+                &.hasyear {
+                    width: 175px;
+                }
+            }
+            &:nth-of-type(2) { width: 200px; text-align: left; }
+            &:nth-of-type(3) { text-align: right; }
+            &:nth-of-type(4) { width: 100px;text-align: center; }
+            &:nth-of-type(5) { text-align: left; }
+            &:nth-of-type(6) { width: 200px; text-align: left; }
+        }
+
+        th {
+            text-align: center;
+        }
+
+        .club-qualifier {
+            color: #666666;
+            font-size: 0.8rem;
+        }
+    }
+    &.table-scorers {
+        tr:not(.joint) {
+            td:first-of-type,
+            td:last-of-type {
+                text-align: center;
+                width: 80px;
+            }
+        }
+        td {
+            border-left: 1px solid #dee2e6;
+            &[rowspan] {
+                vertical-align: middle;
+            }
+            &:first-of-type {
+                border-left: 0;
+            }
+        }
+        tr.joint {
+            td:first-of-type {
+                border-left: 1px solid #dee2e6;
+            }
+        }
+    }
+    &.table-cupround {
+        width: auto;
+        td,
+        th {
+            width: 200px;
+        }
+    }
+    &.table-league-history {
+        th {
+            text-align: center;
+        }
+        td:nth-of-type(1) { width: 110px; text-align: center;}
+        td:nth-child(n+2):nth-child(-n+7),
+        td:nth-child(n+9):nth-child(-n+16) { width: 50px; text-align: center; }
+    }
+    &.table-cup-record {
+        td:nth-child(n+2) { width: 200px; }
+    }
+    &.table-head2head {
+        td, th { vertical-align: middle; }
+        th:nth-child(n+2):nth-child(-n+9),
+        td:nth-child(n+2):nth-child(-n+9) { width: 80px; text-align: center; }
+        td:nth-child(10) { width: 280px; }
+        .recent {
+            &.recent--win abbr { background-color: #BBF3BB; }
+            &.recent--loss abbr { background-color: #FFBBBB; }
+            &.recent--draw abbr { background-color: #666666; color: #FFFFFF; }
+            abbr {
+                border-radius: 7px;
+                display: inline-block;
+                margin-right: 10px;
+                padding: 0 5px;
+                text-align: center;
+                text-decoration: none;
+                width: 40px;
+            }
+            &:last-child abbr { margin-right: 0; }
+            &.recent--latest abbr { padding: 5px; }
+        }
+    }
+}
+
+.stat-card {
+    height: 100%;
+    .card-header {
+        background-color: #ffffff;
+        text-align: center;
+    }
+    .card-body {
+        &.stat-number {
+            align-items: center;
+            display: flex;
+            font-size: 2rem;
+            justify-content: center;
+            min-height: 100px;
+        }
+        &.stat-club {
+            .europe-changed {
+                color: #999999;
+            }
+        }
+    }
+}
+
+abbr[title] {
+    text-decoration-color: #999999;
+    text-decoration-style: dashed;
+    text-underline-offset: 4px;
 }

@@ -1,20 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>LuxFoot | International Players</title>
-        <link href="assets/css/styles.css" rel="stylesheet" />
-        <link rel="icon" type="image/x-icon" href="favicon.png" />
-    </head>
-    <body class="hasNav">
-        <div class="nav">
-            <h1>
-                <a href="index.html">Luxembourgish Football</a>: <a href="players.html">International Players</a>:
-            </h1>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>LuxFoot</title>
+		<link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="assets/css/styles.css" />
+		<link rel="icon" type="image/x-icon" href="favicon.png" />
+	</head>
+	<body>
+		<div class="container-fluid sticky-top">
+			<nav class="navbar navbar-expand-lg">
+				<div class="container">
+					<a class="navbar-brand" href="index.html">
+						<img src="favicon.png" alt="LuxFoot" title="LuxFoot" />
+					</a>
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarSupportedContent">
+						<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+							<li class="nav-item">
+								<a class="nav-link active" aria-current="page" href="players.html">International Players</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link active" aria-current="page" href="player.html?p=THOMPSAM">Amy THOMPSON</a>
+							</li>
+						</ul>
+						<span class="navbar-text">
+							Updated 2026-12-14
+						</span>
+					</div>
+				</div>
+			</nav>
+		</div>
+        <div class="container mt-4 pb-5 mb-5">
+
+            <h2 id="stats">Summary</h2>
+            <div class="row row-cols-5 g-3">
+                <div class="col">
+                    <div class="card stat-card">
+                        <div class="card-header">Caps</div>
+                        <div class="card-body stat-number">90</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card stat-card">
+                        <div class="card-header">Goals</div>
+                        <div class="card-body stat-number">120</div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 id="matches" class="mt-5">Matches</h2>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table mb-0 table-matches-detailed">
+                    <tbody>
+                        <tr>
+                            <td class="hasyear">12 August 2027</td><td>2027 WCQ Group F</td><td>Luxembourg</td><td>1&mdash;2</td><td><strong>France</strong></td></td>
+                            <td />
+                        </tr>
+                        <tr>
+							<td class="hasyear">1 August 2027</td><td>Friendly</td><td>Luxembourg</td><td>2&mdash;1</td><td>Tahiti</td>
+                            <td>1 goal</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
         </div>
-
-        <div id="dataContainer"></div>
-
-        <script src="assets/js/min/common.min.js" type="text/javascript"></script>
-        <script src="assets/js/min/player.min.js" type="module"></script>
-    </body>
+		<script src="assets/js/min/bootstrap.bundle.min.js"></script>
+	</body>
 </html>

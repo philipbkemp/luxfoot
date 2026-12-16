@@ -1,21 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>LuxFoot | International Players</title>
-        <link href="assets/css/styles.css" rel="stylesheet" />
-        <link rel="icon" type="image/x-icon" href="favicon.png" />
-    </head>
-    <body class="hasNav">
-        <div class="nav">
-            <h1>
-                <a href="index.html">Luxembourgish Football</a>: International Players
-            </h1>
-            <ul id="competitions"></ul>
-        </div>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>LuxFoot</title>
+		<link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="assets/css/styles.css" />
+		<link rel="icon" type="image/x-icon" href="favicon.png" />
+	</head>
+	<body>
+		<div class="container-fluid sticky-top">
+			<nav class="navbar navbar-expand-lg">
+				<div class="container">
+					<a class="navbar-brand" href="index.html">
+						<img src="favicon.png" alt="LuxFoot" title="LuxFoot" />
+					</a>
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarSupportedContent">
+						<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+							<li class="nav-item">
+								<a class="nav-link active" aria-current="page" href="players.html">International Players</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" aria-current="page" href="players.html#men">Men</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" aria-current="page" href="players.html#women">Women</a>
+							</li>
+						</ul>
+						<span class="navbar-text">
+							Updated 2026-12-14
+						</span>
+					</div>
+				</div>
+			</nav>
+		</div>
+        <div class="container mt-4 pb-5 mb-5">
 
-        <div id="dataContainer"></div>
-        
-        <script src="assets/js/min/common.min.js" type="text/javascript"></script>
-        <script src="assets/js/min/players.min.js" type="module"></script>
-    </body>
+            <h2 id="men">Men</h2>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table mb-0 table-intplayers table-bordered">
+                    <thead>
+                        <th>Player</th>
+                        <th>Caps</th>
+                        <th>Goals</th>
+                        <th>Debut</th>
+                        <th>Recent match</th>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th><a href="player.html?p=JANSLAUR">Laurent JANS</a></th>
+                            <td>120</td><td>6</td>
+                            <td>2006 v Estonia</td>
+                            <td>2026 v Iceland</td>
+                        </tr>
+                        <tr>
+                            <th><a href="player.html?p=JANSLAUR">Laurent JANS</a></th>
+                            <td>110</td><td>6</td>
+                            <td>2006 v Estonia</td>
+                            <td>2026 v Iceland</td>
+                        </tr>
+                        <tr>
+                            <th><a href="player.html?p=JANSLAUR">Laurent JANS</a></th>
+                            <td>100</td><td>6</td>
+                            <td>2006 v Estonia</td>
+                            <td>2026 v Iceland</td>
+                        </tr>
+                        <tr>
+                            <th><a href="player.html?p=JANSLAUR">Laurent JANS</a></th>
+                            <td>90</td><td>6</td>
+                            <td>2006 v Estonia</td>
+                            <td>2026 v Iceland</td>
+                        </tr>
+                        <tr>
+                            <th><a href="player.html?p=JANSLAUR">Laurent JANS</a></th>
+                            <td>80</td><td>6</td>
+                            <td>2006 v Estonia</td>
+                            <td>2026 v Iceland</td>
+                        </tr>
+                    </tbody>
+                    <tfoot class="pager">
+                        <tr>
+                            <td colspan="5">
+                                <button>1</button>
+                                <button>2</button>
+                                <button>3</button>
+                                <button>4</button>
+                                <button>5</button>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <h2 id="women" class="mt-5">Women</h2>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table mb-0 table-intplayers table-bordered">
+                    <thead>
+                        <th>Player</th>
+                        <th>Caps</th>
+                        <th>Goals</th>
+                        <th>Debut</th>
+                        <th>Recent match</th>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th><a href="player.html?p=JANSLAUR">Amy THOMPSON</a></th>
+                            <td>120</td><td>6</td>
+                            <td>2006 v Estonia</td>
+                            <td>2026 v Iceland</td>
+                        </tr>
+                        <tr>
+                            <th><a href="player.html?p=JANSLAUR">Laurent JANS</a></th>
+                            <td>110</td><td>6</td>
+                            <td>2006 v Estonia</td>
+                            <td>2026 v Iceland</td>
+                        </tr>
+                        <tr>
+                            <th><a href="player.html?p=JANSLAUR">Laurent JANS</a></th>
+                            <td>100</td><td>6</td>
+                            <td>2006 v Estonia</td>
+                            <td>2026 v Iceland</td>
+                        </tr>
+                        <tr>
+                            <th><a href="player.html?p=JANSLAUR">Laurent JANS</a></th>
+                            <td>90</td><td>6</td>
+                            <td>2006 v Estonia</td>
+                            <td>2026 v Iceland</td>
+                        </tr>
+                        <tr>
+                            <th><a href="player.html?p=JANSLAUR">Laurent JANS</a></th>
+                            <td>80</td><td>6</td>
+                            <td>2006 v Estonia</td>
+                            <td>2026 v Iceland</td>
+                        </tr>
+                    </tbody>
+                    <tfoot class="pager">
+                        <tr>
+                            <td colspan="5">
+                                <button>1</button>
+                                <button>2</button>
+                                <button>3</button>
+                                <button>4</button>
+                                <button>5</button>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+        </div>
+		<script src="assets/js/min/bootstrap.bundle.min.js"></script>
+	</body>
 </html>

@@ -1,22 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>LuxFoot | Seasons</title>
-        <link href="assets/css/styles.css" rel="stylesheet" />
-        <link rel="icon" type="image/x-icon" href="favicon.png" />
-    </head>
-    <body class="hasNav">
-        <div class="nav">
-            <h1>
-                <a href="index.html">Luxembourgish Football</a>: <a href="seasons.html">Seasons</a>:
-            </h1>
-            <ul id="prev-next"></ul>
-            <ul id="competitions"></ul>
-        </div>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>LuxFoot</title>
+		<link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="assets/css/styles.css" />
+		<link rel="icon" type="image/x-icon" href="favicon.png" />
+	</head>
+	<body>
+		<div class="container-fluid sticky-top">
+			<nav class="navbar navbar-expand-lg">
+				<div class="container">
+					<a class="navbar-brand" href="index.html">
+						<img src="favicon.png" alt="LuxFoot" title="LuxFoot" />
+					</a>
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarSupportedContent">
+						<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+							<li class="nav-item">
+								<a class="nav-link active" aria-current="page" href="season.html?s=2026-27">2026&mdash;27</a>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Men's leagues</a>
+								<ul class="dropdown-menu">
+									<li><a class="dropdown-item" href="league.html?s=2026-27&m=1">National Division</a></li>
+									<li><a class="dropdown-item" href="league.html?s=2026-27&m=2">Division of Honour</a></li>
+									<li><a class="dropdown-item" href="league.html?s=2026-27&m=3.1">1. Division Series 1</a></li>
+									<li><a class="dropdown-item" href="league.html?s=2026-27&m=3.2">1. Division Series 2</a></li>
+									<li><a class="dropdown-item" href="league.html?s=2026-27&m=4.1">2. Division Series 1</a></li>
+									<li><a class="dropdown-item" href="league.html?s=2026-27&m=4.2">2. Division Series 2</a></li>
+									<li><a class="dropdown-item" href="league.html?s=2026-27&m=5">3. Division</a></li>
+								</ul>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Women's leagues</a>
+								<ul class="dropdown-menu">
+									<li><a class="dropdown-item" href="league.html?s=2026-27&w=1">Ligue 1</a></li>
+									<li><a class="dropdown-item" href="league.html?s=2026-27&w=2">Ligue 2</a></li>
+									<li><a class="dropdown-item" href="league.html?s=2026-27&w=3.1">Ligue 3 Series 1</a></li>
+									<li><a class="dropdown-item" href="league.html?s=2026-27&w=3.2">Ligue 3 Series 2</a></li>
+								</ul>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Cups</a>
+								<ul class="dropdown-menu">
+									<li><a class="dropdown-item" href="cup.html?s=2026-27&m=lux">Luxembourg Cup</a></li>
+									<li><a class="dropdown-item" href="cup.html?s=2026-27&w=lux">Women's Cup</a></li>
+									<li><a class="dropdown-item" href="cup.html?s=2026-27&m=flf">FLF Cup</a></li>
+								</ul>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">UEFA Competitions</a>
+								<ul class="dropdown-menu">
+									<li><a class="dropdown-item" href="europe.html?s=2026-27&m=1">Men's</a></li>
+									<li><a class="dropdown-item" href="europe.html?s=2026-27&w=1">Women's</a></li>
+								</ul>
+							</li>
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Internationals</a>
+								<ul class="dropdown-menu">
+									<li><a class="dropdown-item" href="int.html?s=2026-27&m=1">Men's</a></li>
+									<li><a class="dropdown-item" href="int.html?s=2026-27&w=1">Women's</a></li>
+								</ul>
+							</li>
+						</ul>
+						<span class="navbar-text">
+							Updated 2026-12-14
+						</span>
+					</div>
+				</div>
+			</nav>
+		</div>
 
-        <div id="dataContainer"></div>
+		<div class="container mt-4 pb-5 mb-5">
+			<h2>National Division</h2>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table mb-0 table-standings table-bordered">
+                    <thead>
+                        <tr>
+                            <th scope="col"></th>
+                            <th scope="col">Team</th>
+                            <th scope="col">P</th>
+                            <th scope="col">W</th>
+                            <th scope="col">D</th>
+                            <th scope="col">L</th>
+                            <th scope="col">F</th>
+                            <th scope="col">A</th>
+                            <th scope="col">GD</th>
+                            <th scope="col">PTS</th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-group-divider">
+                        <tr>
+                            <td>1</td>
+                            <th scope="row">Differdange 03</th>
+                            <td>15</td><td>13</td><td>1</td><td>1</td><td>44</td><td>15</td><td>+29</td><td>40</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <th scope="row">UNA Strassen</th>
+                            <td>15</td><td>13</td><td>1</td><td>1</td><td>28</td><td>7</td><td>+21</td><td>40</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <th scope="row">Mondorf-les-Bains</th>
+                            <td>15</td><td>11</td><td>1</td><td>3</td><td>33</td><td>22</td><td>+11</td><td>34</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+			<h2 class="mt-5">Ligue 1</h2>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table mb-0 table-standings table-bordered">
+                    <thead>
+                        <tr>
+                            <th scope="col"></th>
+                            <th scope="col">Team</th>
+                            <th scope="col">P</th>
+                            <th scope="col">W</th>
+                            <th scope="col">D</th>
+                            <th scope="col">L</th>
+                            <th scope="col">F</th>
+                            <th scope="col">A</th>
+                            <th scope="col">GD</th>
+                            <th scope="col">PTS</th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-group-divider">
+                        <tr>
+                            <td>1</td>
+                            <th scope="row">Differdange 03</th>
+                            <td>15</td><td>13</td><td>1</td><td>1</td><td>44</td><td>15</td><td>+29</td><td>40</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <th scope="row">UNA Strassen</th>
+                            <td>15</td><td>13</td><td>1</td><td>1</td><td>28</td><td>7</td><td>+21</td><td>40</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <th scope="row">Mondorf-les-Bains</th>
+                            <td>15</td><td>11</td><td>1</td><td>3</td><td>33</td><td>22</td><td>+11</td><td>34</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
 
-        <script src="assets/js/min/common.min.js" type="text/javascript"></script>
-        <script src="assets/js/min/season.min.js" type="module"></script>
-    </body>
+		<script src="assets/js/min/bootstrap.bundle.min.js"></script>
+	</body>
 </html>

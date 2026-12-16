@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>LuxFoot</title>
+		<link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="assets/css/styles.css" />
+		<link rel="icon" type="image/x-icon" href="favicon.png" />
+	</head>
+	<body>
+		<div class="container-fluid sticky-top">
+			<nav class="navbar navbar-expand-lg">
+				<div class="container">
+					<a class="navbar-brand" href="index.html">
+						<img src="favicon.png" alt="LuxFoot" title="LuxFoot" />
+					</a>
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarSupportedContent">
+						<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+							<li class="nav-item">
+								<a class="nav-link active" aria-current="page" href="season.html?y=2026-27">2026&mdash;27</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link active" aria-current="page" href="league.html?s=2026-27m=1">National Division</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" aria-current="page" href="league.html?s=2026-27m=1#table">Table</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" aria-current="page" href="league.html?s=2026-27m=1#results">Results</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" aria-current="page" href="league.html?s=2026-27m=1#matches">Matches</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" aria-current="page" href="league.html?s=2026-27m=1#scorers">Top Scorers</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" aria-current="page" href="league.html?s=2026-27m=1#stats">Statistics</a>
+							</li>
+						</ul>
+						<span class="navbar-text">
+							Updated 2026-12-14
+						</span>
+					</div>
+				</div>
+			</nav>
+		</div>
+        <div class="container mt-4 pb-5 mb-5">
+
+            <div class="alert alert-warning py-1">
+                3pts for a win
+            </div>
+
+            <h2 id="table">Table</h2>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table mb-0 table-standings table-bordered">
+                    <thead>
+                        <tr>
+                            <th scope="col"></th>
+                            <th scope="col">Team</th>
+                            <th scope="col">P</th>
+                            <th scope="col">W</th>
+                            <th scope="col">D</th>
+                            <th scope="col">L</th>
+                            <th scope="col">F</th>
+                            <th scope="col">A</th>
+                            <th scope="col">GD</th>
+                            <th scope="col">PTS</th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-group-divider">
+                        <tr class="champion">
+                            <td>1</td>
+                            <th scope="row">Differdange 03</th>
+                            <td>15</td><td>13</td><td>1</td><td>1</td><td>44</td><td>15</td><td>+29</td><td>40</td>
+                        </tr>
+                        <tr class="playoff-promotion">
+                            <td>2</td>
+                            <th scope="row">UNA Strassen</th>
+                            <td>15</td><td>13</td><td>1</td><td>1</td><td>28</td><td>7</td><td>+21</td><td>40</td>
+                        </tr>
+                        <tr class="europe">
+                            <td>3</td>
+                            <th scope="row">Mondorf-les-Bains</th>
+                            <td>15</td><td>11</td><td>1</td><td>3</td><td>33</td><td>22</td><td>+11</td><td>34</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <th scope="row">Mondorf-les-Bains</th>
+                            <td>15</td><td>11</td><td>1</td><td>3</td><td>33</td><td>22</td><td>+11</td><td>34</td>
+                        </tr>
+                        <tr class="playoff-relegation">
+                            <td>3</td>
+                            <th scope="row">Mondorf-les-Bains</th>
+                            <td>15</td><td>11</td><td>1</td><td>3</td><td>33</td><td>22</td><td>+11</td><td>34</td>
+                        </tr>
+                        <tr class="relegation">
+                            <td>3</td>
+                            <th scope="row">Mondorf-les-Bains</th>
+                            <td>15</td><td>11</td><td>1</td><td>3</td><td>33</td><td>22</td><td>+11</td><td>34</td>
+                        </tr>
+                        <tr class="relegation">
+                            <td>3</td>
+                            <th scope="row">Mondorf-les-Bains</th>
+                            <td>15</td><td>11</td><td>1</td><td>3</td><td>33</td><td>22</td><td>+11</td><td>34</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="10">Swift Hesperange deducted 12 points</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <h2 id="results" class="mt-5">Results</h2>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table mb-0 table-results">
+                    <thead>
+                        <tr>
+                            <th scope="col"></th>
+                            <th scope="col">BIS</th>
+                            <th scope="col">DIF</th>
+                            <th scope="col">DUD</th>
+                            <th scope="col">444</th>
+                            <th scope="col">555</th>
+                            <th scope="col">666</th>
+                            <th scope="col">777</th>
+                            <th scope="col">888</th>
+                            <th scope="col">999</th>
+                            <th scope="col">000</th>
+                            <th scope="col">AAA</th>
+                            <th scope="col">BBB</th>
+                            <th scope="col">CCC</th>
+                            <th scope="col">DDD</th>
+                            <th scope="col">EEE</th>
+                            <th scope="col">FFF</th>
+                        </tr>
+                    </thead>
+                    <tbody class="table-group-divider">
+                        <tr>
+                            <th scope="row">Atert Bissen</th>
+                            <td>&mdash;</td><td class="away-win">2&mdash;3</td><td class="home-win">2&mdash;0</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Differdange 03</th>
+                            <td class="draw">1&mdash;1</td><td>&mdash;</td><td class="away-win">1&mdash;2</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">F91 Dudelange</th>
+                            <td></td><td></td><td>&mdash;</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="17">Swift Hesperange v Mondercange abandoned due to lack of players. Mondercange awarded 3&mdash;0 victory</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <h2 id="matches" class="mt-5">Matches</h2>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table mb-0 table-matches">
+                    <tbody>
+                        <tr>
+                            <td></td><td></td><td></td>
+                        </tr>
+                        <tr>
+                            <th colspan="3">1 August</th>
+                        </tr>
+                        <tr>
+                            <td>Progres Niederkorn</td><td>2&mdash;1</td><td>Jeunesse Esch</td>
+                        </tr>
+                        <tr>
+                            <td>Wiltz 71</td><td>1&mdash;1</td><td>Etzella Ettelbruck</td>
+                        </tr>
+                        <tr>
+                            <th colspan="3">2 August</th>
+                        </tr>
+                        <tr>
+                            <td>Mondorf-les-Bains</td><td>3&mdash;2</td><td>Differdange 03</td>
+                        </tr>
+                        <tr>
+                            <td>US Rumelange</td><td>1&mdash;0</td><td>Swift Heserpange</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 id="scorers" class="mt-5">Top scorers</h2>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table mb-0 table-scorers">
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Hatim Far</td>
+                            <td>Mondorf-les-Bains</td>
+                            <td>19</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Patrick Macedo</td>
+                            <td>Residence Walferdange</td>
+                            <td>14</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="4">5</td>
+                            <td>Dominik Stolz</td>
+                            <td>Racing Union</td>
+                            <td rowspan="4">9</td>
+                        </tr>
+                        <tr class="joint">
+                            <td>Dominik Stolz</td>
+                            <td>Racing Union</td>
+                        </tr>
+                        <tr class="joint">
+                            <td>Dominik Stolz</td>
+                            <td>Racing Union</td>
+                        </tr>
+                        <tr class="joint">
+                            <td>Dominik Stolz</td>
+                            <td>Racing Union</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Patrick Macedo</td>
+                            <td>Residence Walferdange</td>
+                            <td>6</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 id="stats" class="mt-5">Statistics</h2>
+            <div class="row row-cols-5 g-3">
+                <div class="col">
+                    <div class="card stat-card">
+                        <div class="card-header">Matches</div>
+                        <div class="card-body stat-number">120</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card stat-card">
+                        <div class="card-header">Goals</div>
+                        <div class="card-body stat-number">400</div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card stat-card">
+                        <div class="card-header">Goals per game</div>
+                        <div class="card-body stat-number">2.9</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+		<script src="assets/js/min/bootstrap.bundle.min.js"></script>
+	</body>
+</html>

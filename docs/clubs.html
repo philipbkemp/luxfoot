@@ -1,20 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <title>LuxFoot | Clubs</title>
-        <link href="assets/css/styles.css" rel="stylesheet" />
-        <link rel="icon" type="image/x-icon" href="favicon.png" />
-    </head>
-    <body class="hasNav">
-        <div class="nav">
-            <h1>
-                <a href="index.html">Luxembourgish Football</a>: Clubs
-            </h1>
-        </div>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>LuxFoot</title>
+		<link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+		<link rel="stylesheet" href="assets/css/styles.css" />
+		<link rel="icon" type="image/x-icon" href="favicon.png" />
+	</head>
+	<body>
+		<div class="container-fluid sticky-top">
+			<nav class="navbar navbar-expand-lg">
+				<div class="container">
+					<a class="navbar-brand" href="index.html">
+						<img src="favicon.png" alt="LuxFoot" title="LuxFoot" />
+					</a>
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarSupportedContent">
+						<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+							<li class="nav-item">
+								<a class="nav-link active" aria-current="page" href="clubs.html">Clubs</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" aria-current="page" href="clubs.html#men">Men's</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" aria-current="page" href="clubs.html#women">Women's</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" aria-current="page" href="clubs.html#defunct">Defunct</a>
+							</li>
+						</ul>
+						<span class="navbar-text">
+							Updated 2026-12-14
+						</span>
+					</div>
+				</div>
+			</nav>
+		</div>
+        <div class="container mt-4 mb-5">
+            <h2 id="men">Men's teams</h2>
+            <h3>National Division</h3>
+            <div class="row row-cols-5 g-3">
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+            </div>
+            <h3>Division of Honour</h3>
+            <div class="row row-cols-5 g-3">
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+            </div>
+            <h3>1. Division</h3>
+            <div class="row row-cols-5 g-3">
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+            </div>
+            <h3>2. Division</h3>
+            <div class="row row-cols-5 g-3">
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+            </div>
+            <h3>3. Division</h3>
+            <div class="row row-cols-5 g-3">
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+            </div>
 
-        <div id="dataContainer"></div>
-        
-        <script src="assets/js/min/common.min.js" type="text/javascript"></script>
-        <script src="assets/js/min/clubs.min.js" type="module"></script>
-    </body>
+            <h2 id="women" class="mt-5">Women's teams</h2>
+            <h3>Ligue 1</h3>
+            <div class="row row-cols-5 g-3">
+                <div class="col"><a href="club.html?c=BLVL&w=1" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL&w=1" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL&w=1" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+            </div>
+            <h3>Ligue 2</h3>
+            <div class="row row-cols-5 g-3">
+                <div class="col"><a href="club.html?c=BLVL&w=1" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL&w=1" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL&w=1" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+            </div>
+            <h3>Ligue 3</h3>
+            <div class="row row-cols-5 g-3">
+                <div class="col"><a href="club.html?c=BLVL&w=1" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL&w=1" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL&w=1" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+            </div>
+
+            <h2 id="defunct" class="mt-5">Defunct teams</h2>
+            <h3>Ligue 1</h3>
+            <div class="row row-cols-5 g-3">
+                <div class="col"><a href="club.html?c=BLVL&" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL&" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+                <div class="col"><a href="club.html?c=BLVL&" class='btn btn-outline-primary w-100'>Atert Bissen</a></div>
+            </div>
+        </div>
+		<script src="assets/js/min/bootstrap.bundle.min.js"></script>
+	</body>
 </html>

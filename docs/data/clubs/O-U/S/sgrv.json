@@ -1,8 +1,0 @@
-{
-    "name": "Stade Mosellan Grevenmacher",
-    "founded": "1909-01-08",
-    "history": [
-        {"season": "1909-10","event": "FOUNDED"},
-        {"season": "1914-15","event": "RENAME","new_name": "CGRV"}
-    ]
-}
